@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio Fotográfico</title>
+    <link rel="stylesheet" href="./css/estilow.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a class="navbar_logo" href="#inicio">FotoStudio</a>
+        
+        <ul class="nav_links" id="navLinks">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#equipo">Equipo</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#agendar">Agendar</a></li>
+            <li><a href="#contacto">Ubicación y Contacto</a></li>
+        </ul>
+
+        <a href="#" class="nav_toggle" id="navToggle" aria-label="Abrir menú">
+            <img src="./images/list.svg" alt="Menú">
+        </a>
+    </nav>
+
+    <header class="hero" id="inicio">
+        <video class="videobg" autoplay loop muted playsinline>
+            <source src="./images/wa.mp4" type="video/mp4">
+        </video>
+        <div class="hero-content">
+            <h1>Capturamos tus mejores momentos</h1>
+            <p>Sesiones fotográficas profesionales para eventos, retratos y mascotas</p>
+            <a href="#agendar" class="btn">Agendar Sesión</a>
+        </div>
+    </header>
+
+    <section class="contenido" id="nosotros">
+        <div class="contenido_inner">
+            <h2>Nosotros</h2>
+            <p>Conoce nuestra misión, visión y compromiso en cada sesión</p>
+        </div>
+
+        <section class="cards">    
+            <div class="card">
+                <div class="card_inner">
+                    <div class="card_front">
+                        <div class="card_icon"></div>
+                        <h3 class="card_title">Misión</h3>
+                    </div>
+                    <div class="card_back">
+                        <p class="card_text">Ofrecer servicios fotográficos creativos y de calidad, capturando recuerdos únicos para cada cliente.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card_inner">
+                    <div class="card_front">
+                        <div class="card_icon"></div>
+                        <h3 class="card_title">Visión</h3>
+                    </div>
+                    <div class="card_back">
+                        <p class="card_text">Ser un estudio fotográfico reconocido por nuestra puntualidad, trato amable y estilo visual.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card_inner">
+                    <div class="card_front">
+                        <div class="card_icon"></div>
+                        <h3 class="card_title">Valores</h3>
+                    </div>
+                    <div class="card_back">
+                        <p class="card_text">Responsabilidad, creatividad y compromiso en la entrega de cada trabajo agendado.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <section class="contenido_inner" id="equipo" style="margin-top: 50px;">
+        <h2>Equipo de Trabajo</h2>
+        <p>Las personas detrás de cada fotografía</p>
+
+        <div class="equipo-contenedor">
+            <div class="equipo-card">
+                <h3>Kevin Bravo</h3>
+                <p><strong>Fotógrafo Principal</strong></p>
+                <p>Encargado de sesiones en exterior, retratos y dirección de cámara.</p>
+            </div>
+            <div class="equipo-card">
+                <h3>Ana Martínez</h3>
+                <p><strong>Editora Digital</strong></p>
+                <p>Encargada de retoque fotográfico, color y entrega final.</p>
+            </div>
+            <div class="equipo-card">
+                <h3>Luis Hernández</h3>
+                <p><strong>Asistente de Producción</strong></p>
+                <p>Apoyo en iluminación, locaciones y atención a clientes.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="contenido_inner" id="galeria" style="margin-top: 60px;">
+        <h2>Galería</h2>
+        <p>Explora nuestra colección de imágenes</p>
+    </div>
+
+    <section class="galeria">
+        <div class="galeria_item">
+            <img src="./images/galeria/Rei Ayanami X Chivas.jpg" alt="Imagen de galería 1">
+        </div>
+        <div class="galeria_item">
+            <img src="./images/galeria/Luisito Zorxx on TikTok.jpg" alt="Imagen de galería 2">
+        </div>
+        <div class="galeria_item">
+            <img src="./images/galeria/walter.jpg" alt="Imagen de galería 3">
+        </div>
+        <div class="galeria_item">
+            <img src="./images/galeria/pollo.jpg" alt="Imagen de galería 4">
+        </div>
+        <div class="galeria_item">
+            <img src="./images/galeria/wo.jpg" alt="Imagen de galería 5">
+        </div>
+        <div class="galeria_item">
+            <img src="./images/galeria/soñado.jpg" alt="Imagen de galería 6">
+        </div>
+    </section>
+
+    <section class="seccion-agendar" id="agendar">
+        <div class="contenido_inner">
+            <h2>Agendar Trabajo y Panel de Pendientes</h2>
+            <p>Registra una nueva sesión fotográfica, actualiza su estatus o elimina trabajos hechos</p>
+        </div>
+
+        <div class="contenedor-crud">
+            <div class="caja-formulario">
+                <h3>Nuevo Pedido</h3>
+                <form id="formularioPedidos">
+                    <label for="nombrePersona">1. Nombre Persona:</label>
+                    <input type="text" id="nombrePersona" placeholder="Ej. Juan Pérez">
+
+                    <label for="fechaPedido">2. Fecha Pedido:</label>
+                    <input type="date" id="fechaPedido">
+
+                    <label for="anticipo">3. Anticipo ($):</label>
+                    <input type="number" id="anticipo" placeholder="Ej. 500" min="0" step="0.01">
+
+                    <label for="fechaEntrega">4. Fecha Entrega:</label>
+                    <input type="date" id="fechaEntrega">
+
+                    <label for="descripcion">5. Descripción:</label>
+                    <input type="text" id="descripcion" placeholder="Ej. Sesión de fotos de mascota">
+
+                    <label for="estatus">6. Estatus:</label>
+                    <select id="estatus">
+                        <option value="">Selecciona una opción</option>
+                        <option value="Pendiente">Pendiente</option>
+                        <option value="En proceso">En proceso</option>
+                        <option value="Hecho">Hecho</option>
+                    </select>
+
+                    <p id="mensajeError" class="texto-error"></p>
+
+                    <button type="submit" class="btn-registrar">Agendar Trabajo</button>
+                </form>
+            </div>
+
+            <div class="caja-registros">
+                <h3>Panel de Trabajos Pendientes</h3>
+                <div class="tabla-clientes">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nombre Persona</th>
+                                <th>Fecha Pedido</th>
+                                <th>Anticipo</th>
+                                <th>Fecha Entrega</th>
+                                <th>Descripción</th>
+                                <th>Estatus</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tablaPedidos">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion-contacto" id="contacto">
+        <div class="contacto-contenedor">
+            <div class="contacto-info">
+                <h2>ubicación</h2>
+                <p class="direccion">
+                    Av. Morelos #245, Col. Centro<br>
+                    Zacapu, Michoacán, CP 58600
+                </p>
+
+                <h3>Síguenos</h3>
+                <div class="redes-iconos">
+                    <p>Instagram</p>
+                    <p>Facebook</p>
+                    <p>WhatsApp</p>
+                    <p>Correo</p>
+                </div>
+
+                <p class="privacidad">&copy; 2026 Política de privacidad</p>
+            </div>
+
+            <div class="contacto-form-box">
+                <h2>Formulario de contacto</h2>
+                <form class="form-contacto-simple" id="formContacto">
+                    <input type="text" id="contactoNombre" placeholder="Enter your Name">
+                    <input type="email" id="contactoCorreo" placeholder="Enter a valid email address">
+                    <textarea rows="5" id="contactoMensaje" placeholder="Enter your message"></textarea>
+                    <button type="submit" class="btn-enviar-contacto">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <div id="easterEggBox" class="easter-egg-oculto">
+        <div class="easter-egg-contenido">
+            <img src="./images/galeria/dj shark.jpg" alt="Sorpresa">
+            <p id="easterEggTexto">¡Gracias por escribirnos!</p>
+            <button type="button" id="cerrarEasterEgg" class="btn-registrar">Cerrar</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>FotoStudio &copy; 2026 - Proyecto de Aplicaciones Web</p>
+    </footer>
+
+    <script src="./js/verDatos.js"></script>
+    <script src="./js/guardaDatos.js"></script>
+</body>
+</html>
